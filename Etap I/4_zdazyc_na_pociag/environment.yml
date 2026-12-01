@@ -1,0 +1,18 @@
+# Paczki do zadań IV OAI (wersja 1.0.0)
+name: zdazyc_na_pociag
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.13
+  - pip
+  - pip:
+      # Podstawowe biblioteki naukowe i przetwarzania danych
+      - numpy==2.4.6
+      - scipy==1.18.1
+      - pandas==3.0.5
+
+      # Uczenie maszynowe
+      - scikit-learn==1.9.1
+
+      # Głębokie uczenie (ekosystem PyTorch)
+      - torch==2.11.0

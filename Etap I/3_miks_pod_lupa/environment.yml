@@ -1,0 +1,21 @@
+# Paczki do zadań IV OAI (wersja 1.0.0)
+name: miks_pod_lupa
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.13
+  - pip
+  - pip:
+      # Podstawowe biblioteki naukowe i przetwarzania danych
+      - numpy==2.4.6
+      - scipy==1.18.1
+      - pandas==3.0.5
+
+      # Uczenie maszynowe
+      - scikit-learn==1.9.1
+
+      # Głębokie uczenie (ekosystem PyTorch)
+      - torch==2.11.0
+
+      # Narzędzia, serializacja i konfiguracja
+      - tqdm==4.70.1

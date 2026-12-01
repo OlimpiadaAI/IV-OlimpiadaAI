@@ -1,0 +1,14 @@
+# Paczki do zadań IV OAI (wersja 1.0.0)
+name: polisemia
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.13
+  - pip
+  - pip:
+      # Podstawowe biblioteki naukowe i przetwarzania danych
+      - numpy==2.4.6
+      - pandas==3.0.5
+
+      # Uczenie maszynowe
+      - scikit-learn==1.9.1

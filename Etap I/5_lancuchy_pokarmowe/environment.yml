@@ -1,0 +1,22 @@
+# Paczki do zadań IV OAI (wersja 1.0.0)
+name: lancuchy_pokarmowe
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.13
+  - pip
+  - pip:
+      # Podstawowe biblioteki naukowe i przetwarzania danych
+      - numpy==2.4.6
+      - scipy==1.18.1
+      - pandas==3.0.5
+
+      # Uczenie maszynowe
+      - scikit-learn==1.9.1
+      - xgboost==3.3.0
+      - lightgbm==4.7.0
+      - catboost==1.2.10
+
+      # Głębokie uczenie (ekosystem PyTorch)
+      - torch==2.11.0
+      - torch_geometric==2.8.0.post1
